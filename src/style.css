@@ -1,0 +1,36 @@
+*{box-sizing:border-box}body{margin:0;background:#f4f5f7;color:#171717;font-family:Inter,system-ui,Arial,sans-serif}main{max-width:760px;margin:auto;padding:18px}header{background:#171717;color:white;border-radius:18px;padding:24px}.brand{font-weight:900;font-size:23px;letter-spacing:1px}.brand span{font-size:11px;color:#d7b56d;margin-left:8px}.sub{color:#c9c9c9;margin-top:7px;font-size:13px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:14px 0}.stats article,.panel{background:white;border-radius:14px;padding:15px;box-shadow:0 2px 12px #00000008}.stats small,.record small{display:block;color:#747474;font-size:11px}.stats strong{display:block;font-size:19px;margin-top:6px}nav{display:flex;gap:7px;margin:14px 0;overflow:auto}button{border:0;border-radius:10px;padding:11px 13px;background:#eceef1;font-weight:650;cursor:pointer;color:#222;white-space:nowrap}.active,.primary{background:#171717;color:white}.panel h1{font-size:21px;margin:2px 0 18px}label{display:block;font-size:12px;font-weight:700;margin:14px 0 6px}input{width:100%;padding:13px;border:1px solid #d9dce1;border-radius:10px;font:inherit;background:white}.fixed{padding:12px;background:#f1f2f4;border-radius:10px;font-size:13px;color:#555}.hint{font-size:12px;color:#777;line-height:1.5}.estimate{background:#f7f2e7;border:1px solid #eadbb8;border-radius:12px;padding:15px;margin:16px 0}.estimate small,.estimate strong{display:block}.estimate strong{font-size:27px;margin:5px 0}.primary{width:100%;margin-top:16px;padding:14px}.note{font-size:13px;color:#247344}.record{display:flex;align-items:center;gap:10px;justify-content:space-between;border-bottom:1px solid #eee;padding:13px 0;font-size:13px}.record div{flex:1;min-width:0}.record b{display:block;overflow-wrap:anywhere}.record button{font-size:11px}footer{text-align:center;color:#888;font-size:11px;padding:20px}@media(max-width:480px){main{padding:12px}.stats strong{font-size:16px}.stats article{padding:11px}.record{flex-wrap:wrap}}
+
+/* --- Map & routing (v0.2) --- */
+[hidden]{display:none!important}
+button:disabled{opacity:.55;cursor:default}
+a{color:#8a6a1f;font-weight:650}
+.fixed{display:flex;align-items:center;gap:9px}
+.dot{flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;font-size:11px;font-weight:800;color:white}
+.dot-a{background:#171717}
+.search{display:flex;gap:7px}.search input{flex:1;min-width:0}.search button{background:#171717;color:white}
+.results{list-style:none;margin:6px 0 0;padding:0;border:1px solid #d9dce1;border-radius:10px;overflow:hidden;background:white}
+.results li+li{border-top:1px solid #eee}
+.results button{display:block;width:100%;text-align:left;background:white;border-radius:0;font-weight:500;font-size:13px;white-space:normal;line-height:1.4;padding:10px 12px}
+.results button:hover,.results button:focus{background:#f7f2e7}
+.map{width:100%;border-radius:12px;margin-top:12px;border:1px solid #d9dce1;z-index:0;background:#e9ecef}
+.warn{color:#a5481c}
+.route{display:flex;gap:12px;justify-content:space-between;align-items:flex-start;background:#f1f2f4;border-radius:12px;padding:12px;margin-top:10px;font-size:13px}
+.route>div:first-child{min-width:0}
+.route small{display:block;color:#747474;font-size:11px;margin:2px 0}
+.route span{display:block;overflow-wrap:anywhere;margin-bottom:4px}
+.route small b{color:#171717;font-size:13px}
+.route-actions{display:flex;flex-direction:column;gap:6px;align-items:flex-end;flex:none;font-size:12px}
+.route-actions button{font-size:11px;padding:7px 10px;background:white}
+.pin{width:30px;height:30px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);display:grid;place-items:center;box-shadow:0 2px 6px #0005;border:2px solid white}
+.pin span{transform:rotate(45deg);color:white;font-weight:800;font-size:12px;font-family:Inter,system-ui,Arial,sans-serif}
+.pin-pickup{background:#171717}.pin-dest{background:#c4902c}
+.toolbar{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:6px;flex-wrap:wrap}
+.chips{display:flex;gap:6px}.chips button{padding:7px 11px;font-size:12px}
+.record .record-actions{display:flex;flex-direction:column;gap:6px;flex:none}
+.danger{background:#fbeaea;color:#a12626}
+.paid{color:#247344;font-weight:700}.pending{color:#a5481c;font-weight:700}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+@media(max-width:480px){.route{flex-direction:column}.route-actions{flex-direction:row;align-items:center}.record .record-actions{flex-direction:row}}
+select{width:100%;padding:13px;border:1px solid #d9dce1;border-radius:10px;font:inherit;background:white;color:#171717}
+.subfield{margin-top:8px}
+.pinned{font-size:12px;color:#555;margin:6px 0 0;overflow-wrap:anywhere}
